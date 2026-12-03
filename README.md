@@ -1,0 +1,30 @@
+# AquaGreen
+
+An Oasis Agritech concept for measuring duckweed surface coverage with a fixed overhead camera. The first study asks whether a tray photograph can also predict the drained fresh weight of its harvest. Hardware assembly, camera compatibility checks and trials are pending.
+
+[AquaGreen project page](https://oasisagritech.org/products/aquagreen/)
+
+## Set up the bench
+
+Allow roughly 1.2 × 1.5 m including standing room. Use a 120 × 60 cm bench with two opaque 40 × 30 cm trays. Keep a stock culture in one and use the other for measurements. Mark the waterline and tray position. Start with the camera about 50 cm above the water and adjust until all four inside corners are visible. Keep the scale and computer on the dry side. Secure the camera and cables independently of the tray.
+
+Use diffuse white lights from opposite sides. Take a bare-water photo and adjust the lamps until reflections leave the measurement area clear. Record the camera height, resolution, exposure and white balance. Check which settings can be locked on the selected computer.
+
+## Choose a computer
+
+* **Raspberry Pi 5, 4 GB** — proposed starting point for scheduled capture and offline image analysis. [Canadian starter kit](https://www.pishop.ca/product/raspberry-pi-5-starter-kit-4gb/)
+* **NVIDIA Jetson Orin Nano Super** — proposed platform for testing segmentation models against the same saved photos. [Canadian developer kit](https://www.canadacomputers.com/en/barebones-mini-pcs/267615/nvidia-jetson-orin-nano-super-developer-kit-945-13766-0000-000.html)
+
+Both designs use one overhead USB camera. The preliminary parts list is in BOM.csv. Verify a full-resolution still capture and stable settings on the chosen operating system before collecting a series.
+
+## Pair a photo with a harvest
+
+1. Tare the weighing cup and photograph bare water as a control.
+2. Transfer duckweed from the stock tray. Once settled, photograph the whole measurement tray and assign a unique photo ID.
+3. Harvest all plants from the photographed tray. Drain in the same sieve for a fixed, recorded time and weigh immediately. Enter the drained mass and photo ID in harvest-log.csv.
+4. Repeat at sparse, intermediate and near-complete coverage on several days. Save original photos. Trace duckweed within the water boundary on a sample of images. Reference coverage is 100 × traced duckweed area / traced water-surface area, including the area underneath the plants in the denominator.
+5. Compare automated and reference coverage in percentage points. For the separate fresh-weight experiment, fit the relationship on training days and assess error in grams on whole held-out days. Report errors by density and retain near-full trays with differing masses.
+
+## Interpretation
+
+Overlapping fronds can hide additional mass at full coverage. Algae, glare and changes in light can alter the image. The usable range for biomass estimates requires local harvest data. Water quality, multispectral sensing and dosing are separate future studies. This release contains the study plan, parts list and blank recording sheet.
