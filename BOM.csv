@@ -1,11 +1,11 @@
 variant,ref,part,spec,qty,unit_usd_low,unit_usd_high,source
 Shared,CAM,USB colour camera,Logitech C920s,1,,,https://www.logitech.com/en-ca/shop/p/c920s-pro-hd-webcam
-Shared,MOUNT,Adjustable overhead arm,Quarter-inch camera mount and bench clamp,1,,,Canadian photographic supplier
-Shared,TRAY,Opaque food-safe tray,Approx. 40 x 30 cm with freeboard above waterline,2,,,Canadian food-service supplier
-Shared,LIGHT,Diffuse white lamp,Matching lamps for opposite sides of measurement tray,2,,,Canadian lighting supplier
-Shared,GROW,Grow light and timer,For the stock tray,1,,,Canadian horticultural supplier
-Shared,SCALE,Digital balance,0.1 g resolution with capacity for cup and harvest,1,,,Canadian laboratory supplier
-Shared,DRAIN,Harvest supplies,Fine sieve plus weighing cup and timer,1,,,Canadian kitchen supplier
+Shared,MOUNT,Adjustable overhead arm,Quarter-inch camera mount and bench clamp,1,,,Photographic supplier
+Shared,TRAY,Opaque food-safe tray,Approx. 40 x 30 cm with freeboard above waterline,2,,,Food-service supplier
+Shared,LIGHT,Diffuse white lamp,Matching lamps for opposite sides of measurement tray,2,,,Lighting supplier
+Shared,GROW,Grow light and timer,For the stock tray,1,,,Horticultural supplier
+Shared,SCALE,Digital balance,0.1 g resolution with capacity for cup and harvest,1,,,Laboratory supplier
+Shared,DRAIN,Harvest supplies,Fine sieve plus weighing cup and timer,1,,,Kitchen supplier
 Pi,PI,Raspberry Pi 5 starter kit,4 GB board with power and storage,1,,,https://www.pishop.ca/product/raspberry-pi-5-starter-kit-4gb/
 Jetson,HOST,NVIDIA Jetson Orin Nano Super,Developer kit,1,,,https://www.canadacomputers.com/en/barebones-mini-pcs/267615/nvidia-jetson-orin-nano-super-developer-kit-945-13766-0000-000.html
-Jetson,BOOT,Boot storage,Compatible microSD or NVMe if required by kit,1,,,Canadian computer supplier
+Jetson,BOOT,Boot storage,Compatible microSD or NVMe if required by kit,1,,,Computer supplier
