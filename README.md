@@ -28,3 +28,9 @@ Both designs use one overhead USB camera. The preliminary parts list is in BOM.c
 ## Interpretation
 
 Overlapping fronds can hide additional mass at full coverage. Algae, glare and changes in light can alter the image. The usable range for biomass estimates requires local harvest data. Water quality, multispectral sensing and dosing are separate future studies. This release contains the study plan, parts list and blank recording sheet.
+
+## License
+
+- Software: MIT, see [LICENSE](LICENSE).
+- Hardware design (the parts list, [BOM.csv](BOM.csv)): CERN Open Hardware Licence Version 2, Permissive (CERN-OHL-P-2.0), see [LICENSE-HARDWARE.txt](LICENSE-HARDWARE.txt).
+- Documentation (this README and the other written guides, protocols and data sheets): Creative Commons Attribution 4.0 (CC BY 4.0), see [LICENSE-DOCS.txt](LICENSE-DOCS.txt).
