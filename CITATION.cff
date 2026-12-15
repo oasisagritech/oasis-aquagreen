@@ -3,14 +3,15 @@ cff-version: 1.2.0
 message: If you use this work, please cite it as below.
 type: software
 title: 'AquaGreen: duckweed coverage and harvest-weight study kit'
-abstract: A camera-based kit and study protocol relating duckweed and azolla surface coverage to harvest
-  weight. It is a concept; image coverage has not yet been compared with weighed harvests.
+abstract: AquaGreen software prototype for green area from photographs. The new command-line tool measured
+  21 synthetic PNGs across seven coverage levels and three exposures. The tests also covered cropping,
+  glare and dark frames. Physical calibration and field validation are pending.
 authors:
 - given-names: Hicham
   family-names: Haddad
   affiliation: Oasis Agritech
   orcid: https://orcid.org/0009-0006-3958-1190
-version: 0.1.0
+version: 0.2.0
 license: MIT
 repository-code: https://github.com/oasisagritech/oasis-aquagreen
 url: https://oasisagritech.org/products/aquagreen/

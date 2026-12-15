@@ -1,0 +1,20 @@
+$ python -m pytest -p no:cacheprovider -q -rA
+
+.....                                                                    [100%]
+=================================== PASSES ====================================
+____________________________ test_synthetic_series ____________________________
+---------------------------- Captured stdout call -----------------------------
+21 synthetic cover/exposure combinations saved and checked
+=========================== short test summary info ===========================
+PASSED test_prototype.py::test_synthetic_series
+PASSED test_prototype.py::test_crop_excludes_green_frame
+PASSED test_prototype.py::test_unusable_light[white-glare]
+PASSED test_prototype.py::test_unusable_light[black-dark]
+PASSED test_prototype.py::test_bad_crop
+5 passed in 1.42s
+
+$ python prototype.py demo ../../evidence/aquagreen
+
+21 synthetic cover/exposure combinations saved and checked
+
+Result: 5 passed

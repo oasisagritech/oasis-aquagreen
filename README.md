@@ -1,8 +1,20 @@
 # AquaGreen
 
-An Oasis Agritech concept for measuring duckweed surface coverage with a fixed overhead camera. The first study asks whether a tray photograph can also predict the drained fresh weight of its harvest. Hardware assembly, camera compatibility checks and trials are pending.
+**Software prototype (TRL 3)** · Green area from photographs. [Synthetic checks and limits](SOFTWARE-EVIDENCE.md). Hardware and field performance remain unverified.
+
+An offline prototype estimates green surface coverage from a saved overhead photograph. The first study asks whether a tray photograph can also predict the drained fresh weight of its harvest. Hardware assembly, camera compatibility checks and trials are pending.
 
 [AquaGreen project page](https://oasisagritech.org/products/aquagreen/)
+
+## Run the coverage prototype
+
+Use Python 3 with NumPy and Pillow. Run the following from the project directory:
+
+    python prototype.py demo synthetic
+    python prototype.py measure synthetic/synthetic-050-1.0.png --box 0 0 160 120
+    python -m pytest -q
+
+For an actual tray, pass its photograph and set the rectangle to the water boundary. Supply the left and top coordinates and the exclusive right and bottom bounds in pixels after applying camera orientation. Use an overhead view. The file stem supplies the photo ID. Copy the percentage to the matching row in harvest-log.csv. The classifier counts pixels with green at least 45, at least 18 above red and 12 above blue on the 8-bit scale. These initial thresholds need local calibration. Review lighting flags, background and algae by hand. This workflow measures green area only.
 
 ## Set up the bench
 
@@ -27,7 +39,7 @@ Both designs use one overhead USB camera. The preliminary parts list is in BOM.c
 
 ## Interpretation
 
-Overlapping fronds can hide additional mass at full coverage. Algae, glare and changes in light can alter the image. The usable range for biomass estimates requires local harvest data. Water quality, multispectral sensing and dosing are separate future studies. This release contains the study plan, parts list and blank recording sheet.
+Overlapping fronds can hide additional mass at full coverage. Algae, glare and changes in light can alter the image. The usable range for biomass estimates requires local harvest data. Water quality, multispectral sensing and dosing are separate future studies.
 
 ## License
 
