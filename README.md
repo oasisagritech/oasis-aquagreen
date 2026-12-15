@@ -1,12 +1,12 @@
 # AquaGreen
 
-**Software prototype (TRL 3)** · Green area from photographs. [Synthetic checks and limits](SOFTWARE-EVIDENCE.md). Hardware and field performance remain unverified.
+**Concept (TRL 2)** · Green area from photographs: software checked on synthetic data only ([checks and limits](SOFTWARE-EVIDENCE.md)). No physical build, real data or field trial yet.
 
-An offline prototype estimates green surface coverage from a saved overhead photograph. The first study asks whether a tray photograph can also predict the drained fresh weight of its harvest. Hardware assembly, camera compatibility checks and trials are pending.
+An offline tool estimates green surface coverage from a saved overhead photograph. The first study asks whether a tray photograph can also predict the drained fresh weight of its harvest. Hardware assembly, camera compatibility checks and trials are pending.
 
 [AquaGreen project page](https://oasisagritech.org/products/aquagreen/)
 
-## Run the coverage prototype
+## Run the coverage tool
 
 Use Python 3 with NumPy and Pillow. Run the following from the project directory:
 
