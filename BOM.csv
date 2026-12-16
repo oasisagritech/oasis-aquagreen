@@ -7,5 +7,3 @@ Shared,GROW,Grow light and timer,For the stock tray,1,,,Horticultural supplier
 Shared,SCALE,Digital balance,0.1 g resolution with capacity for cup and harvest,1,,,Laboratory supplier
 Shared,DRAIN,Harvest supplies,Fine sieve plus weighing cup and timer,1,,,Kitchen supplier
 Pi,PI,Raspberry Pi 5 starter kit,4 GB board with power and storage,1,,,https://www.pishop.ca/product/raspberry-pi-5-starter-kit-4gb/
-Jetson,HOST,NVIDIA Jetson Orin Nano Super,Developer kit,1,,,https://www.canadacomputers.com/en/barebones-mini-pcs/267615/nvidia-jetson-orin-nano-super-developer-kit-945-13766-0000-000.html
-Jetson,BOOT,Boot storage,Compatible microSD or NVMe if required by kit,1,,,Computer supplier

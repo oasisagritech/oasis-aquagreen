@@ -22,12 +22,11 @@ Allow roughly 1.2 × 1.5 m including standing room. Use a 120 × 60 cm bench wit
 
 Use diffuse white lights from opposite sides. Take a bare-water photo and adjust the lamps until reflections leave the measurement area clear. Record the camera height, resolution, exposure and white balance. Check which settings can be locked on the selected computer.
 
-## Choose a computer
+## Computer
 
 * **Raspberry Pi 5, 4 GB** — proposed starting point for scheduled capture and offline image analysis. [Starter kit](https://www.pishop.ca/product/raspberry-pi-5-starter-kit-4gb/)
-* **NVIDIA Jetson Orin Nano Super** — proposed platform for testing segmentation models against the same saved photos. [Developer kit](https://www.canadacomputers.com/en/barebones-mini-pcs/267615/nvidia-jetson-orin-nano-super-developer-kit-945-13766-0000-000.html)
 
-Both designs use one overhead USB camera. The preliminary parts list is in BOM.csv. Verify a full-resolution still capture and stable settings on the chosen operating system before collecting a series.
+The design uses one overhead USB camera. The preliminary parts list is in BOM.csv. Verify a full-resolution still capture and stable settings on the chosen operating system before collecting a series.
 
 ## Pair a photo with a harvest
 
