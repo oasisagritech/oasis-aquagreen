@@ -1,0 +1,22 @@
+{
+  "mast-foot": {
+    "volume": 46816.4,
+    "bed_area": 4121.4,
+    "overhang": 19.6,
+    "size": [
+      70.0,
+      60.0,
+      40.0
+    ]
+  },
+  "camera-arm": {
+    "volume": 30165.4,
+    "bed_area": 2816.5,
+    "overhang": 86.4,
+    "size": [
+      184.0,
+      28.0,
+      22.0
+    ]
+  }
+}
