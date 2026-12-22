@@ -37,6 +37,7 @@ module camera_arm() {
       translate([0.6, 0.6, 0]) linear_extrude(height = 0.6) rr2d(150.5 - 0.6, 16 - 1.2, 3.4);
       translate([0, 0, 0.6]) linear_extrude(height = 7.4) rr2d(150.5 + 3, 16, 4);
     }
+    translate([162, 8, -1]) cylinder(d = 20.3, h = 26);           // keep the bar out of the mast bore
     for (x=[10:14:60]) translate([x, 8, 4]) hole(6.6);
     for (i = [0:3]) translate([62 + i * 18.5, 2.6, -1]) linear_extrude(height = 10) rr2d(15, 10.8, 4);
   }
