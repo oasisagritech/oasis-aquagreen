@@ -40,6 +40,12 @@ The design uses one overhead USB camera. The preliminary parts list is in BOM.cs
 
 Overlapping fronds can hide additional mass at full coverage. Algae, glare and changes in light can alter the image. The usable range for biomass estimates requires local harvest data. Water quality, multispectral sensing and dosing are separate future studies.
 
+## Cite
+
+Haddad H. (2026). AquaGreen v0.2.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.24847311
+
+This DOI always resolves to the latest archived version.
+
 ## License
 
 - Software: MIT, see [LICENSE](LICENSE).
