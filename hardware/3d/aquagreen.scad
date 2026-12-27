@@ -43,9 +43,9 @@ module camera_arm() {
   }
 }
 
-if (part == "mast-foot") mast_foot();
-if (part == "camera-arm") camera_arm();
-if (part == "all") {
+mat_scale() if (part == "mast-foot") mast_foot();
+mat_scale() if (part == "camera-arm") camera_arm();
+mat_scale() if (part == "all") {
   translate([0, 0, 0]) mast_foot();
   translate([170, 90, 0]) camera_arm();
 }
