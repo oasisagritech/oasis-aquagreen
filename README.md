@@ -1,5 +1,9 @@
 # AquaGreen
 
+<a href="https://certification.oshwa.org/ca000086.html"><img src="assets/oshw-certified-CA000086-wide.svg" alt="OSHW certified open source hardware, UID CA000086" width="240"></a>
+
+Version 0.2.0 is [OSHWA-certified open source hardware](https://certification.oshwa.org/ca000086.html), ID CA000086. See [Open hardware](#open-hardware) for what that covers.
+
 **Concept (TRL 2)** · Green area from photographs: software checked on synthetic data only ([checks and limits](SOFTWARE-EVIDENCE.md)). No physical build, real data or field trial yet.
 
 An offline tool estimates green surface coverage from a saved overhead photograph. The first study asks whether a tray photograph can also predict the drained fresh weight of its harvest. Hardware assembly, camera compatibility checks and trials are pending.
@@ -39,6 +43,10 @@ The design uses one overhead USB camera. The preliminary parts list is in BOM.cs
 ## Interpretation
 
 Overlapping fronds can hide additional mass at full coverage. Algae, glare and changes in light can alter the image. The usable range for biomass estimates requires local harvest data. Water quality, multispectral sensing and dosing are separate future studies.
+
+## Open hardware
+
+Version 0.2.0 of this design was certified by the Open Source Hardware Association (OSHWA) on 28 December 2026, with the ID [CA000086](https://certification.oshwa.org/ca000086.html). The certification covers version 0.2.0 only; a later version would need its own certification and ID. It is about openness, meaning that the files here let anyone study, build, change and sell the design. It says nothing about how well the instrument works. This is still a concept: it has not been built or compared with weighed harvests.
 
 ## Cite
 
