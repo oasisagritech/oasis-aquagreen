@@ -48,9 +48,11 @@ Overlapping fronds can hide additional mass at full coverage. Algae, glare and c
 
 Version 0.2.0 of this design was certified by the Open Source Hardware Association (OSHWA) on 28 December 2026, with the ID [CA000086](https://certification.oshwa.org/ca000086.html). The certification covers version 0.2.0 only; a later version would need its own certification and ID. It is about openness, meaning that the files here let anyone study, build, change and sell the design. It says nothing about how well the instrument works. This is still a concept: it has not been built or compared with weighed harvests.
 
+**Certified files.** The certified version is the [v0.2.0 release](https://github.com/oasisagritech/oasis-aquagreen/tree/v0.2.0). Later changes, on the main branch and in later releases, are not covered by the certificate.
+
 ## Cite
 
-Haddad H. (2026). AquaGreen v0.2.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.24847311
+Haddad H. (2026). AquaGreen v0.3.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.24847311
 
 This DOI always resolves to the latest archived version.
 
